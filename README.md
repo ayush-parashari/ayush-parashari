@@ -1,7 +1,6 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=800&size=40&duration=1&pause=999999&color=00D2FF&center=true&vCenter=true&width=600&height=65&lines=AYUSH+PARASHARI" alt="Ayush Parashari" />
-  <br />
-  <img src="https://img.shields.io/badge/AZURE_CLOUD_%26_DEVOPS_ENGINEER-AI_LANDING_ZONE_ARCHITECT-8B5CF6?style=for-the-badge&labelColor=0078D4" alt="Title" />
+  <h1>Ayush Parashari</h1>
+  <p><b>Azure Cloud &amp; DevOps Engineer | AI Landing Zone Architect</b></p>
 </div>
 
 <!-- Dual Animated Typing SVGs -->
