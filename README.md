@@ -154,6 +154,25 @@ flowchart LR
 - **Event Hubs + Function Apps / Logic Apps** stream and process usage telemetry in real time.
 - **Azure Cosmos DB + Power BI** store and visualize FTU chargebacks, quotas, and cost governance.
 
+### 5. Azure Virtual Network Manager (AVNM) — Hub & Spoke Topology
+
+```mermaid
+flowchart LR
+    OnPrem["Cross-Premises Network (VMs)"] -->|IPsec VPN| VPNGW["VPN Gateway (Hub VNet)"]
+    Bastion["Azure Bastion (Hub VNet)"] -->|Diagnostics| Monitor["Azure Monitor"]
+    Firewall["Azure Firewall (Hub VNet)"] -->|Diagnostics| Monitor
+    VPNGW -->|Diagnostics| Monitor
+    Prod1["Production Spoke VNet 1"] -->|Forced Tunnel| Firewall
+    Prod2["Production Spoke VNet 2"] -->|Forced Tunnel| Firewall
+    NonProd1["Nonproduction Spoke VNet 1"] -->|Connected / Peered| VPNGW
+    NonProd2["Nonproduction Spoke VNet 2"] -->|Connected / Peered| VPNGW
+    NonProd1 <-->|Direct Mesh Peering| NonProd2
+```
+
+- **Centralized Governance:** Azure Virtual Network Manager (AVNM) orchestrates hub-and-spoke connectivity and security admin rules across Production and Non-Production spokes.
+- **Forced Tunneling:** Production spoke subnets route egress traffic through **Azure Firewall** in the Hub VNet.
+- **Diagnostics:** **Azure Bastion**, **Azure Firewall**, and **VPN Gateway** stream diagnostics to **Azure Monitor**.
+
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
 ## 🛠️ Enterprise Toolchain
