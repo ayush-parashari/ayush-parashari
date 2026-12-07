@@ -1,6 +1,6 @@
-<!-- Waving Gradient Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,50:0078D4,100:8B5CF6&height=220&section=header&text=Ayush%20Parashari&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Azure%20Cloud%20%26%20DevOps%20Engineer%20%7C%20AI%20Landing%20Zone%20Architect&descSize=18&descAlignY=60&font=Outfit&animation=twinkling" width="100%" alt="Ayush Parashari Header" />
+  <h1>Ayush Parashari</h1>
+  <p><b>Azure Cloud &amp; DevOps Engineer | AI Landing Zone Architect</b></p>
 </div>
 
 <!-- Dual Animated Typing SVGs -->
