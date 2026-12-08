@@ -1,6 +1,5 @@
 <div align="center">
-  <h1>Ayush Parashari</h1>
-  <p><b>Azure Cloud &amp; DevOps Engineer | AI Landing Zone Architect</b></p>
+  <img src="./assets/header-banner.svg" width="100%" alt="Ayush Parashari — Azure Cloud & DevOps Engineer" />
 </div>
 
 <!-- Dual Animated Typing SVGs -->
@@ -172,6 +171,19 @@ flowchart LR
 - **Centralized Governance:** Azure Virtual Network Manager (AVNM) orchestrates hub-and-spoke connectivity and security admin rules across Production and Non-Production spokes.
 - **Forced Tunneling:** Production spoke subnets route egress traffic through **Azure Firewall** in the Hub VNet.
 - **Diagnostics:** **Azure Bastion**, **Azure Firewall**, and **VPN Gateway** stream diagnostics to **Azure Monitor**.
+
+### 6. Event-Driven CI/CD & Slack ChatOps Automation
+
+```mermaid
+flowchart LR
+    Dev["Developer"] -->|1. Push Code| GH["GitHub Repository"]
+    GH -->|2. Webhook Trigger| AzDo["Azure Pipeline (azure-pipelines.yml)"]
+    AzDo -->|3. Retrieve Secret| VG["Variable Group (slack-secrets)"]
+    AzDo -->|4. POST JSON Payload| Hook["Slack Incoming Webhook"]
+    Hook -->|5. Deliver Notification| Slack["Slack Channel (#project-work)"]
+```
+
+- **Real-Time Visibility:** Event-driven **Azure Pipelines** (`azure-pipelines.yml`) securely retrieve `SLACK_WEBHOOK_URL` from **Variable Groups** and post build/validation status to Slack.
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 

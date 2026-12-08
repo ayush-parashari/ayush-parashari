@@ -1,0 +1,25 @@
+<svg width="1200" height="220" viewBox="0 0 1200 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A1120" />
+      <stop offset="50%" stop-color="#0F294A" />
+      <stop offset="100%" stop-color="#1E1B4B" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00D2FF" />
+      <stop offset="50%" stop-color="#0078D4" />
+      <stop offset="100%" stop-color="#A78BFA" />
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1" />
+    </pattern>
+  </defs>
+  <rect width="1200" height="220" rx="14" fill="url(#bgGrad)" />
+  <rect width="1200" height="220" rx="14" fill="url(#grid)" />
+  <rect x="0" y="214" width="1200" height="6" rx="3" fill="url(#accentGrad)" />
+  <circle cx="1050" cy="60" r="90" fill="#00D2FF" fill-opacity="0.07" />
+  <circle cx="150" cy="170" r="70" fill="#A78BFA" fill-opacity="0.07" />
+  <text x="600" y="95" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="48" font-weight="800" letter-spacing="3">AYUSH PARASHARI</text>
+  <text x="600" y="138" text-anchor="middle" fill="#00D2FF" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="20" font-weight="600" letter-spacing="1.5">AZURE CLOUD &amp; DEVOPS ENGINEER  |  AI LANDING ZONE ARCHITECT</text>
+  <text x="600" y="172" text-anchor="middle" fill="#A78BFA" font-family="Consolas, monospace" font-size="14" font-weight="500">Multi-Subscription AI LZ  •  AVNM Hub &amp; Spoke  •  Zero-Trust DevSecOps  •  FTU FinOps</text>
+</svg>
